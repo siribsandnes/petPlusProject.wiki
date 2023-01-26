@@ -4,4 +4,4 @@ This is the wiki page for the project in Webteknologi and Applikasjonsutvikling.
 # Table of contents
 
 1. [Sprints](https://github.com/siribsandnes/petPlusProject/wiki/Sprints)
-2. [Documentation](https://github.com/siribsandnes/ComputerNetworksProject/wiki/Documentation)
+2. [Documentation](https://github.com/siribsandnes/petPlusProject/wiki/Documentation)
